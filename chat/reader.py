@@ -1,7 +1,6 @@
 import asyncio
 from typing import Callable, Awaitable, Optional
 
-import aiohttp
 from playwright.async_api import (
     TimeoutError as PlaywrightTimeout,
     async_playwright,
